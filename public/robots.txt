@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adupepe.github.io/nexus-studio/sitemap.xml
